@@ -16,3 +16,6 @@ pip install -r requirements.txt
 ## Ejecución
 
 python src/main.py
+
+-----------------------------
+Revisar datos en : https://data.buenosaires.gob.ar/ne/dataset/reclamos-acceso-informacion-publica
